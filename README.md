@@ -1,5 +1,7 @@
 # NAVIA
 
+[ECCV 2026] NAVIA: Neutralizing Token Aggregation via Information Augmentation
+
 **Neutralizing Token Aggregation via Information Augmentation for Efficient Test-Time Adaptation** · ECCV 2026
 
 NAVIA adapts a vision transformer online as it merges redundant patch tokens. On ViT-B/16 and ViT-L/16 it updates the pretrained class embedding, a learned additive bias in selected transformer blocks, and LayerNorm affine parameters. The classifier stays frozen. On the class-token-free SigLIP backbone, the pooling head's frozen query distributes the learned bias across patch tokens before merging.
